@@ -1,0 +1,7 @@
+# Safety whitelist: only the encrypted site files may be committed.
+# Everything else is ignored so plaintext/exports can never be pushed by mistake.
+*
+!index.html
+!.nojekyll
+!robots.txt
+!.gitignore
